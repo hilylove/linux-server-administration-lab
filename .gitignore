@@ -1,0 +1,7 @@
+*.pem
+*.key
+.env
+*.log
+*.iso
+*.vdi
+*.vbox
