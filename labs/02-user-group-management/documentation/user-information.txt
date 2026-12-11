@@ -1,0 +1,8 @@
+=== User Information ===
+uid=1001(alice) gid=1005(alice) groups=1005(alice),1001(it),1003(finance),1004(sysadmin)
+uid=1002(admin01) gid=1006(admin01) groups=1006(admin01),27(sudo),1001(it),1004(sysadmin)
+uid=1003(bob) gid=1007(bob) groups=1007(bob),1002(hr)
+uid=1004(charlie) gid=1008(charlie) groups=1008(charlie),1002(hr)
+uid=1005(david) gid=1009(david) groups=1009(david),1003(finance)
+uid=1006(emma) gid=1010(emma) groups=1010(emma),1003(finance)
+uid=1007(frank) gid=1011(frank) groups=1011(frank),1002(hr)

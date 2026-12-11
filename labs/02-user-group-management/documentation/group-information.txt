@@ -1,0 +1,6 @@
+=== Group Information ===
+it:x:1001:admin01,alice
+hr:x:1002:bob,charlie,frank
+finance:x:1003:david,emma,alice
+sysadmin:x:1004:alice,admin01
+sudo:x:27:ashley,admin01

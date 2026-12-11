@@ -1,0 +1,11 @@
+=== Alice Account Policy
+Last password change					: Dec 10, 2026
+Password expires					: Mar 10, 2027
+Password inactive					: Mar 17, 2027
+Account expires						: never
+Minimum number of days between password change		: 7
+Maximum number of days between password change		: 90
+Number of days of warning before password expires	: 14
+
+=== Frank Account Status
+frank L 2026-12-10 0 99999 7 -1
