@@ -1,0 +1,9 @@
+drwxrws---  2 2770 finance 4096 Dec 17 15:29 /srv/company/finance
+drwxrws---  2 2770 hr      4096 Dec 17 15:29 /srv/company/hr
+drwxrws---+ 2 2770 it      4096 Dec 17 19:12 /srv/company/it
+drwx------  2 root root    4096 Dec 17 15:29 /srv/company/private
+drwxrwxrwt  2 root root    4096 Dec 17 18:55 /srv/company/shared
+drwxr-xr-x  2 root root    4096 Dec 17 19:17 /srv/company/umask-dir
+drwxr-x---  2 root root    4096 Dec 17 19:18 /srv/company/umask-dir-2
+-rw-r-----  1 root root       0 Dec 17 19:18 /srv/company/umask-file-2.txt
+-rw-r--r--  1 root root       0 Dec 17 19:17 /srv/company/umask-file.txt

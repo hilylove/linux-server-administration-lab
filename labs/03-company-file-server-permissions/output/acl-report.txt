@@ -1,0 +1,114 @@
+# file: srv/company
+# owner: root
+# group: root
+user::rwx
+group::r-x
+other::r-x
+
+# file: srv/company/umask-file.txt
+# owner: root
+# group: root
+user::rw-
+group::r--
+other::r--
+
+# file: srv/company/finance
+# owner: 2770
+# group: finance
+# flags: -s-
+user::rwx
+group::rwx
+other::---
+
+# file: srv/company/umask-file-2.txt
+# owner: root
+# group: root
+user::rw-
+group::r--
+other::---
+
+# file: srv/company/shared
+# owner: root
+# group: root
+# flags: --t
+user::rwx
+group::rwx
+other::rwx
+
+# file: srv/company/shared/bob-file.txt
+# owner: bob
+# group: bob
+user::rw-
+group::r--
+other::r--
+
+# file: srv/company/hr
+# owner: 2770
+# group: hr
+# flags: -s-
+user::rwx
+group::rwx
+other::---
+
+# file: srv/company/it
+# owner: 2770
+# group: it
+# flags: -s-
+user::rwx
+user:bob:--x
+group::rwx
+mask::rwx
+other::---
+
+# file: srv/company/it/shared-project.txt
+# owner: root
+# group: it
+user::rw-
+group::r--
+mask::r--
+other::---
+
+# file: srv/company/it/alice.report.txt
+# owner: alice
+# group: it
+user::rw-
+group::r--
+other::r--
+
+# file: srv/company/it/new-report.txt
+# owner: alice
+# group: it
+user::rw-
+user:bob:r-x	#effective:r--
+group::rwx	#effective:rw-
+mask::rw-
+other::---
+
+# file: srv/company/it/alice-report.txt
+# owner: alice
+# group: it
+user::rw-
+group::r--
+other::r--
+
+# file: srv/company/umask-dir
+# owner: root
+# group: root
+user::rwx
+group::r-x
+other::r-x
+
+# file: srv/company/umask-dir-2
+# owner: root
+# group: root
+user::rwx
+group::r-x
+other::---
+
+# file: srv/company/private
+# owner: root
+# group: root
+user::rwx
+group::---
+other::---
+

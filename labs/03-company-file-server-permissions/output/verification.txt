@@ -1,0 +1,26 @@
+===========Company Directory Permissions==========
+
+Directory: /srv/company/it
+drwxrws---+ 2 2770 it 4096 Dec 17 19:12 /srv/company/it
+Owner: UNKNOWN | Group: it | Mode: 2770
+
+Directory: /srv/company/hr
+drwxrws--- 2 2770 hr 4096 Dec 17 15:29 /srv/company/hr
+Owner: UNKNOWN | Group: hr | Mode: 2770
+
+Directory: /srv/company/finance
+drwxrws--- 2 2770 finance 4096 Dec 17 15:29 /srv/company/finance
+Owner: UNKNOWN | Group: finance | Mode: 2770
+
+Directory: /srv/company/shared
+drwxrwxrwt 2 root root 4096 Dec 17 18:55 /srv/company/shared
+Owner: root | Group: root | Mode: 1777
+
+Directory: /srv/company/private
+drwx------ 2 root root 4096 Dec 17 15:29 /srv/company/private
+Owner: root | Group: root | Mode: 700
+
+========ACL Information========
+ACL test file not found.
+
+Verification completed.
