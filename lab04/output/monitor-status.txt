@@ -1,0 +1,22 @@
+● company-monitor.service - Company Service Monitoring Service
+     Loaded: loaded (/etc/systemd/system/company-monitor.service; enabled; preset: enabled)
+     Active: active (running) since Wed 2026-12-23 00:49:09 UTC; 7min ago
+ Invocation: 4dd8d05820ce4d078ef6c2262708dab6
+   Main PID: 9465 (monitor.sh)
+      Tasks: 2 (limit: 1888)
+     Memory: 1.8M (peak: 2.7M)
+        CPU: 259ms
+     CGroup: /system.slice/company-monitor.service
+             ├─9465 /bin/bash /home/ashley/linux-lab/lab04/scripts/monitor.sh
+             └─9752 sleep 30
+
+Dec 23 00:56:10 ubuntu-server monitor.sh[9727]: /dev/mapper/ubuntu--vg-ubuntu--lv   12G  5.5G  5.2G  52% /
+Dec 23 00:56:40 ubuntu-server monitor.sh[9465]: ==============
+Dec 23 00:56:40 ubuntu-server monitor.sh[9465]: Time: Wed Dec 23 12:56:40 AM UTC 2026
+Dec 23 00:56:40 ubuntu-server monitor.sh[9465]: Hostname: ubuntu-server
+Dec 23 00:56:40 ubuntu-server monitor.sh[9749]:  00:56:40 up 10:07,  1 user,  load average: 2.01, 2.02, 2.00
+Dec 23 00:56:40 ubuntu-server monitor.sh[9750]:                total        used        free      shared  buff/cache   available
+Dec 23 00:56:40 ubuntu-server monitor.sh[9750]: Mem:           1.6Gi       408Mi       437Mi       1.1Mi       966Mi       1.2Gi
+Dec 23 00:56:40 ubuntu-server monitor.sh[9750]: Swap:          2.0Gi          0B       2.0Gi
+Dec 23 00:56:40 ubuntu-server monitor.sh[9751]: Filesystem                         Size  Used Avail Use% Mounted on
+Dec 23 00:56:40 ubuntu-server monitor.sh[9751]: /dev/mapper/ubuntu--vg-ubuntu--lv   12G  5.5G  5.2G  52% /

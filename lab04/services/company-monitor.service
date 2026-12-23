@@ -1,0 +1,13 @@
+[Unit]
+Description=Company Service Monitoring Service
+After=network.target
+
+[Service]
+Type=simple
+User=ashley
+ExecStart=/home/ashley/linux-lab/lab04/scripts/monitor.sh
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
